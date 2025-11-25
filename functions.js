@@ -14,7 +14,6 @@ async function saveToSharePoint(event) {
     const resp = await fetch(flowUrl, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messageId })
     });
 
     if (!resp.ok) {
